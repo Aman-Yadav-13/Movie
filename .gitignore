@@ -1,0 +1,38 @@
+# .gitignore for your Movie project
+# Ignore node_modules and build output for React app
+movie-gold-v1/node_modules/
+movie-gold-v1/build/
+
+# Ignore logs and environment files
+movie-gold-v1/.env
+movie-gold-v1/.env.*
+movie-gold-v1/npm-debug.log*
+movie-gold-v1/yarn-debug.log*
+movie-gold-v1/yarn-error.log*
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+.DS_Store
+
+# Ignore Maven/Java build output for Spring Boot app
+web/target/
+web/.classpath
+web/.project
+web/.settings/
+web/.mvn/wrapper/maven-wrapper.jar
+
+# Ignore environment files for backend
+web/.env
+
+# Ignore OS generated files
+Thumbs.db
+
+# Allow these directories to be included in git
+!movie-gold-v1/public/
+!movie-gold-v1/src/
+!web/src/
+!web/pom.xml
+!movie-gold-v1/package.json
+!movie-gold-v1/README.md
+!web/README.md
